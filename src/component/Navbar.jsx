@@ -23,8 +23,7 @@ const Navbar = ({ auth, setAuth }) => {
 
       navigate(`/?q=${keyword}`)
     }
-  };
-
+  }
   return (
     <div>
       <div>
@@ -44,15 +43,12 @@ const Navbar = ({ auth, setAuth }) => {
           )
         }
       </div>
-
       <div className='nav-section'>
         <img
           width={100}
           src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQczE6m0DkX8v68FUdc-QXKvwODThUhO3cUUA&s' />
       </div>
-
       <div className='menu-area'>
-
         <ul className='menu-list'>
           {menuList.map((menu, key) => (
             <li key={key}>{menu}</li>
@@ -60,13 +56,11 @@ const Navbar = ({ auth, setAuth }) => {
 
           }
         </ul>
-
         <div className='search-area'>
           <FontAwesomeIcon icon={faSearch} />
           <input type='text' onKeyDown={handleKeyDown} />
         </div>
       </div>
-
     </div>
   )
 }

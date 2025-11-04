@@ -1,16 +1,9 @@
-# React + Vite
+# React로 간단한 쇼핑몰 만들기
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### 📅 프로젝트 개요
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 전체 상품 페이지, 로그인 페이지, 상품 상세 페이지가 있다.  
+- 로그인 버튼을 누르면 로그인 페이지로 이동한다.  
+- 로그인이 안 되어 있으면 상품 상세 페이지를 볼 수 없다.  
+- 로그인 시 **로그아웃 버튼**이 표시되고, 로그아웃 시 다시 **로그인 버튼**이 표시된다.  
+- 상품을 **검색창**을 통해 검색할 수 있다.
